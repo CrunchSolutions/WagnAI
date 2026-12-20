@@ -1,0 +1,18 @@
+# Python / PyInstaller
+__pycache__/
+*.py[cod]
+*.spec
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Runtime data
+wagnai_workspace/
