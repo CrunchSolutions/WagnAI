@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "web": {
+      "command": "{python}",
+      "args": ["mcp_web_server.py"],
+      "enabled": true,
+      "allow_private": false,
+      "env": {}
+    }
+  }
+}
