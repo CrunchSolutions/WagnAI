@@ -1,0 +1,7 @@
+# Runtime dependencies.
+# The MCP client and bundled web server use only the Python standard library.
+PySide6>=6.6
+ollama>=0.4
+
+# Only needed to rebuild dist/WagnAI.exe from WagnAI_standalone.py:
+# pyinstaller>=6.0

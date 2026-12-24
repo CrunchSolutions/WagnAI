@@ -18,7 +18,7 @@ To customize MCP servers when running the exe, place an `mcp_servers.json` next 
 ## Run from source
 
 ```bash
-pip install PySide6 ollama
+pip install -r requirements.txt
 python gui.py
 ```
 
